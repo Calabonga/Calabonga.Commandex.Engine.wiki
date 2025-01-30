@@ -18,7 +18,7 @@ In version 2.1.0 we added some helpful abstractions:
     
 `CommandexIdentity` implementated `ICommandexIdentity`:
 
-```
+``` csharp
 /// <summary>
 /// This is a CommandexIdentity
 /// </summary>
@@ -70,10 +70,12 @@ public class CommandexIdentity : ICommandexIdentity
     /// </summary>
     public ISecureData SecureData { get; }
 }
+
 ```
 
 `IIdentityManager` can be implemented something like this:
-```
+
+``` csharp
 /// <summary>
 /// Identity manager for commands (modules)
 /// </summary>
@@ -85,7 +87,8 @@ public class IdentityManager : IIdentityManager
 ```
 
 Then you should register your `IdentityManager` in dependency injection:
-```
+
+``` csharp
 // Identity manager for commands (modules)
 services.AddTransient<IIdentityManager, IdentityManager>();
 ``` 
