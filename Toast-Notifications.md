@@ -1,3 +1,4 @@
+## How To
 Toast Notification implemented: Success, Information, Warning, Error. How it works? It's easy.
 1. Inject `INotificationManager` into your ViewModel constructor:
     ```csharp
@@ -57,3 +58,19 @@ Toast Notification implemented: Success, Information, Warning, Error. How it wor
         // or
         _notificationManager.Show(informationToast, "NotificationZone");
         ```
+
+## Known issues
+
+There are many windows created when you are use `Toast Notifications`. That's why when you close main window of the application the process not exit. Please use this solution to close you application correctly.
+
+In `MainWindow` of your App add this:
+```csharp
+protected override void OnClosed(EventArgs e)
+{
+    base.OnClosed(e);
+
+    Application.Current.Shutdown();
+}
+```
+
+ 
