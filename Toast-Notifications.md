@@ -1,5 +1,3 @@
-## Toast Notifications
-
 Toast Notification implemented: Success, Information, Warning, Error. How it works? It's easy.
 1. Inject `INotificationManager` into your ViewModel constructor:
     ```csharp
